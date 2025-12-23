@@ -16,20 +16,20 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"turniplabs.examplemod.ExampleMod"
+			"kn.kinfuyuki.btafix.betterwhenfixed"
 		],
 		"beforeGameStart": [
-			"turniplabs.examplemod.ExampleMod"
+			"kn.kinfuyuki.btafix"
 		],
 		"afterGameStart": [
-			"turniplabs.examplemod.ExampleMod"
+			"kn.kinfuyuki.btafix"
 		],
 		"recipesReady": [
-			"turniplabs.examplemod.ExampleMod"
+			"kn.kinfuyuki.btafix"
 		]
 	},
 	"mixins": [
-		"examplemod.mixins.json"
+		"betterwhenfixed.mixin.json"
 	],
 	"depends": {
 		"fabricloader": ">=${fabricloader}",

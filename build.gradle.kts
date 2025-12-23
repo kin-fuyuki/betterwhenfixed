@@ -49,7 +49,6 @@ dependencies {
 	runtimeOnly(libs.clientJar)
 	implementation(libs.loader)
 	// If you do not need Halplibe you can comment out or delete this line.
-	implementation(libs.halplibe)
 	implementation(libs.modMenu)
 	implementation(libs.legacyLwjgl)
 
@@ -116,7 +115,6 @@ tasks {
 		val resourceMap = mapOf(
 			"version" to modVersion.get(),
 			"fabricloader" to libs.versions.loader.get(),
-			"halplibe" to libs.versions.halplibe.get(),
 			"java" to libs.versions.java.get(),
 			"modmenu" to libs.versions.modMenu.get()
 		)
